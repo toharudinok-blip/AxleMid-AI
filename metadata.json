@@ -1,0 +1,7 @@
+{
+  "name": "AxleMid AI",
+  "description": "Asisten AI hibrida: Ahli diagnostik otomotif dan asisten pengetahuan umum.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
